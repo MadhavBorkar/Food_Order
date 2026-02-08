@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./style.css">
-    <title>Document</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Restaurant Menu</title>
 </head>
 <body>
 <section class="main">
@@ -38,23 +38,46 @@
             </ol>
         </div>
     </section>
-    
-    <section class="main-Page">
 
+    <section class="main-Page">
         <section class="serchbar">
-            <input  id="searchbar" type="text" placeholder="Search Food Item">
+            <input id="searchbar" type="text" placeholder="Search Food Item">
             <button>Sign Up</button>
             <button>Log In</button>
             <img src="./asset/—Pngtree—javanese character with blangkon holding_8999487 1.png" alt="Logo">
         </section>
 
-        <img class="main-Page-Img" src="./asset/Screenshot 2023-07-14 at 11.14 1.png" alt="Image">
-
-        <section class="Menu" id="menu">
-        </section>
+        <div class="content-scroll">
+            <img class="main-Page-Img" src="./asset/Screenshot 2023-07-14 at 11.14 1.png" alt="Image">
+            <section class="Menu" id="menu"></section>
+        </div>
 
     </section>
 </section>
-</body>
+
+<button id="cartBtn" class="floating-cart">🛒 Cart (<span id="cartCount">0</span>)</button>
+
+<div class="cart-overlay hidden" id="cartOverlay">
+  <div class="cart">
+    <h2>Your Cart</h2>
+    <div id="cartItems"></div>
+
+    <div class="cart-summary">
+      <h3>Total: ₹<span id="cartTotal">0</span></h3>
+
+      <select id="paymentMethod">
+        <option value="">Select Payment Method</option>
+        <option value="Cash">Cash</option>
+        <option value="Card">Card</option>
+        <option value="UPI">UPI</option>
+      </select>
+
+      <button id="placeOrderBtn">Place Order</button>
+      <button id="closeCartBtn" class="secondary">Close</button>
+    </div>
+  </div>
+</div>
+
 <script src="./script.js"></script>
+</body>
 </html>
